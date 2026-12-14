@@ -2,6 +2,9 @@
 [![Build Status](https://travis-ci.org/bobby-b-bot/reddit.svg?branch=master)](https://travis-ci.org/bobby-b-bot/reddit) ![GitHub release](https://img.shields.io/github/release/bobby-b-bot/reddit.svg) ![GitHub All Releases](https://img.shields.io/github/downloads/bobby-b-bot/reddit/total.svg) ![GitHub issues](https://img.shields.io/github/issues-raw/bobby-b-bot/reddit.svg) ![GitHub](https://img.shields.io/github/license/bobby-b-bot/reddit.svg) ![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/bobby_b_bot.svg?style=social) [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/L3L814HD5)
 
 
+> [!IMPORTANT]
+> **The Reddit bot has moved to [bobby-b-bot/reddit-v2](https://github.com/bobby-b-bot/reddit-v2).** Version 2 is a rewrite with a web control panel, replies when the bot is tagged, analytics and a Docker setup. This repository is kept for reference only and is no longer maintained; the last version of its code is tagged [`legacy-v1`](https://github.com/bobby-b-bot/reddit/tree/legacy-v1).
+
 In this repository you can find the Reddit (and original) version of the Bobby B Bot.
 
 ## How to use it
